@@ -44,6 +44,7 @@ public class LocalizationAnalyzer : DiagnosticAnalyzer
             [new RequiredLocalization("characters")
                 .Add("SYMBOLID.title", "The SYMBOLNAME")
                 .Add("SYMBOLID.titleObject", "The SYMBOLNAME")
+                .Add("SYMBOLID.shortTitle", "SYMBOLNAME")
                 .Add("SYMBOLID.description", "Character Selection\\nScreen Description")
                 .Add("SYMBOLID.pronounObject", "him/her/it")
                 .Add("SYMBOLID.possessiveAdjective", "his/her/its")
